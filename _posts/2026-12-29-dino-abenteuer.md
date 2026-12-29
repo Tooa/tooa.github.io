@@ -21,7 +21,7 @@ I vibe-coded most of the game and used AI to draft the reading passages and clue
 
 <div class="d-flex flex-column flex-md-row align-items-md-center gap-3 gap-md-4 my-5 p-4 bg-light border rounded-3">
   <p class="m-0">You can play the home edition for free in your browser. The game is in German and you can start without a class code.</p>
-  <a class="btn btn-primary text-white fs-3 fw-bold flex-shrink-0 px-4 py-3" href="/dino-abenteuer/">
+  <a class="btn btn-primary text-white fs-3 fw-bold flex-shrink-0 px-4 py-3" href="https://dino.uli-fahrer.de/unlock">
     <i class="fas fa-play me-2" aria-hidden="true"></i>Play Dino-Abenteuer
   </a>
 </div>
